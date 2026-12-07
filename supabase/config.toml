@@ -1,0 +1,19 @@
+project_id = "ojakart"
+
+[functions.track-contact]
+verify_jwt = false
+
+[functions.start-subscription]
+verify_jwt = false
+
+[functions.verify-subscription]
+verify_jwt = false
+
+[functions.paystack-webhook]
+verify_jwt = false
+
+[functions.moderate-shop]
+verify_jwt = false
+
+[functions.cancel-subscription]
+verify_jwt = false
